@@ -1,0 +1,8 @@
+{
+  "source": "DEMO ONLY: supplied twiggy_genie_v1.zip was not present",
+  "restaurants": [
+    {"name":"Green Leaf Kitchen","city":"Bengaluru","cuisine":"South Indian","rating":4.5,"dishes":[{"name":"Masala Dosa","price_paise":18000,"diet":"veg","jain":false,"allergens":["milk"],"spice":2,"prep_minutes":18},{"name":"Idli Sambar","price_paise":12000,"diet":"veg","jain":false,"allergens":[],"spice":1,"prep_minutes":15}]},
+    {"name":"Saffron Bowl","city":"Bengaluru","cuisine":"North Indian","rating":4.3,"dishes":[{"name":"Paneer Rice Bowl","price_paise":26000,"diet":"veg","jain":true,"allergens":["milk"],"spice":2,"prep_minutes":22},{"name":"Chana Bowl","price_paise":21000,"diet":"veg","jain":true,"allergens":[],"spice":1,"prep_minutes":20}]},
+    {"name":"Coastal Catch","city":"Bengaluru","cuisine":"Seafood","rating":4.4,"dishes":[{"name":"Fish Curry Rice","price_paise":39000,"diet":"nonveg","jain":false,"allergens":["fish"],"spice":3,"prep_minutes":28}]}
+  ]
+}
